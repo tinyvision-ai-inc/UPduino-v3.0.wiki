@@ -31,6 +31,7 @@ Here is a proposed set of features for the UPduino 3.0 design:
   * DTR capable flash to support even higher throughput
 * Programming:
   * Connect DONE signal to the FTDI
+  * FPGA CRAM programming capability
 * LED:
   * Smaller 3 color LED?
   * Bring out the 3 color LED pins to alternate (DNI) LED footprints to allow these to be used for other applications such as IR LED's etc.
